@@ -1,0 +1,50 @@
+# Android and IDE output
+**/build/
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+.externalNativeBuild/
+.cxx/
+captures/
+*.iml
+
+# Local machine files
+local.properties
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and signing material
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.csr
+*.der
+*.mobileprovision
+signing.properties
+release.properties
+google-services.json
+.env
+.env.*
+!.env.example
+
+# Temporary files and release artifacts
+app/release/
+*.apk
+*.aab
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*.hprof
+.gradle-audit-cache/
+.agents/
+private/

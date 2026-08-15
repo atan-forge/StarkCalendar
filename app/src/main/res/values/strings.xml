@@ -1,0 +1,158 @@
+<resources>
+    <string name="app_name">Stark Calendar</string>
+    <string name="add_event">Add event</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+    <string name="save">Save</string>
+    <string name="settings">Settings</string>
+    <string name="current_month">Current month</string>
+    <string name="go_to_current_month">Go to current month</string>
+    <string name="month_missing_holidays">No holiday data for %1$d. Open Settings to import.</string>
+    <string name="holiday">Holiday</string>
+    <string name="select_month_year">Select month and year</string>
+    <string name="month_picker_description">Select month and year. Current selection: %1$s.</string>
+    <string name="new_event">New event</string>
+    <string name="edit_event">Edit event</string>
+    <string name="event_title">Event title</string>
+    <string name="title_required">Title is required.</string>
+    <string name="title_too_long">Title must be 100 characters or fewer.</string>
+    <string name="end_date_before_start">End date cannot be before start date.</string>
+    <string name="end_time_not_after_start">End time must be after start time.</string>
+    <string name="all_day">All-day</string>
+    <string name="schedule">Schedule</string>
+    <string name="starts">Starts</string>
+    <string name="ends">Ends</string>
+    <string name="reminder">Reminder</string>
+    <string name="color_label">Color label</string>
+    <string name="delete_event">Delete event</string>
+    <string name="delete_event_warning">Delete this event? This cannot be undone.</string>
+    <string name="delete_series_warning">Choose how much of this series to delete. This cannot be undone.</string>
+    <string name="this_event_only">This event only</string>
+    <string name="this_event_only_hint">Change only this occurrence.</string>
+    <string name="this_and_following">This and following</string>
+    <string name="this_and_following_hint">Change this and future occurrences.</string>
+    <string name="all_events_in_series">All events in series</string>
+    <string name="all_events_in_series_hint">Change every occurrence in the series.</string>
+    <string name="delete_this_event_only_hint">Delete only this occurrence.</string>
+    <string name="delete_this_and_following_hint">Delete this and future occurrences. Past occurrences stay.</string>
+    <string name="delete_all_events_hint">Delete every occurrence permanently.</string>
+    <string name="all_events">All events</string>
+    <string name="edit_recurring_event">Edit recurring event</string>
+    <string name="choose_events_to_change">Choose which events to change.</string>
+    <string name="recurring">Recurring</string>
+    <string name="reminder_icon_description">Reminder</string>
+    <string name="event_options">Event options</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="nothing_scheduled">Nothing scheduled.</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="notification_permission_message">Allow notifications to show event reminders.</string>
+    <string name="allow">Allow</string>
+    <string name="not_now">Not now</string>
+    <string name="improve_reminder_accuracy">Improve reminder accuracy</string>
+    <string name="exact_alarm_message">Allowing alarms can improve reminder timing. Reminders still work without it, but timing can be less exact.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="select_time">Select time</string>
+    <string name="ok">OK</string>
+    <string name="alert">Alert</string>
+    <string name="at_event_time">At time of event</string>
+    <string name="hour_before">1 hour before</string>
+    <string name="day_before">1 day before</string>
+    <string name="repeat">Repeat</string>
+    <string name="repeat_none">None</string>
+    <string name="repeat_daily">Daily</string>
+    <string name="repeat_weekly">Weekly</string>
+    <string name="repeat_monthly">Monthly</string>
+    <string name="repeat_yearly">Yearly</string>
+    <string name="no_events_accessibility">No events</string>
+    <string name="one_event_accessibility">1 event: %1$s</string>
+    <string name="more_events">+%1$d</string>
+    <string name="holidays_section">Holidays</string>
+    <string name="indonesian_holidays">Indonesian holidays</string>
+    <string name="import_holidays">Import holiday file</string>
+    <string name="import_holiday_data_title">Import holiday data for %1$d?</string>
+    <string name="replace_holiday_data_title">Replace holiday data for %1$d?</string>
+    <string name="replace_holiday_data_message">Existing holiday data for this year will be replaced.</string>
+    <string name="import_action">Import</string>
+    <string name="replace">Replace</string>
+    <string name="holiday_data_none">No holiday data available yet. Import a holiday file to show holidays offline.</string>
+    <string name="holiday_data_through">Holiday data available through %1$d.</string>
+    <string name="holiday_data_missing_year">Holiday data for %1$d is not available yet.</string>
+    <string name="get_holiday_data">Get holiday data</string>
+    <string name="holiday_data_url">https://stark-apps.vercel.app/holidays</string>
+    <string name="holiday_website_unavailable">Could not open the holiday website.</string>
+    <string name="upcoming_holidays">Upcoming holidays</string>
+    <string name="backup_section">Backup</string>
+    <string name="backup_and_import">Backup</string>
+    <string name="backup_description">Export your events to a JSON file or import events from a previous backup. Holiday data is managed separately.</string>
+    <string name="export_backup">Export backup</string>
+    <string name="import_backup">Import backup</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_description">Stark Calendar works offline and does not connect to the internet or use automatic cloud backup. Events, backups, and imported holidays stay on this device unless you export or share a file.</string>
+    <string name="permissions">Permissions</string>
+    <string name="permissions_description">Notifications show event reminders. Allowing alarms can improve reminder timing. Date and time changes are checked only to keep local reminders accurate.</string>
+    <string name="licenses">Licenses</string>
+    <string name="license_app">Stark Calendar - Apache-2.0</string>
+    <string name="license_androidx">AndroidX, Jetpack Compose, Glance, Room - Apache-2.0</string>
+    <string name="license_hilt">Dagger Hilt - Apache-2.0</string>
+    <string name="license_datetime">Kotlinx-datetime - Apache-2.0</string>
+    <string name="license_serialization">Kotlinx-serialization - Apache-2.0</string>
+    <string name="close">Close</string>
+    <string name="backup_exported">Backup exported.</string>
+    <string name="backup_export_failed">Could not export backup.</string>
+    <string name="no_events_to_export">No events to export.</string>
+    <string name="backup_import_failed">Could not import backup. Check the file and try again.</string>
+    <string name="holiday_import_failed">Could not import holidays. Check the file and try again.</string>
+    <string name="holiday_import_one_year">Import one holiday year at a time.</string>
+    <string name="holiday_data_updated">Holiday data for %1$s updated.</string>
+    <string name="no_new_events">No new events found.</string>
+    <plurals name="imported_events">
+        <item quantity="one">Imported 1 event.</item>
+        <item quantity="other">Imported %d events.</item>
+    </plurals>
+    <plurals name="imported_events_reminder_warning">
+        <item quantity="one">Imported 1 event, but its reminder could not be updated.</item>
+        <item quantity="other">Imported %d events, but their reminders could not be updated.</item>
+    </plurals>
+    <string name="event_reminders">Event reminders</string>
+    <string name="event_reminder_channel_description">Notifications for scheduled events.</string>
+    <string name="event_reminder_title">Event reminder</string>
+    <string name="event_starting_soon">Your event is starting soon.</string>
+    <string name="all_day_event">All-day event</string>
+    <string name="starts_at">Starts at %1$s</string>
+    <string name="nothing_upcoming">Nothing upcoming</string>
+    <string name="widget_load_failed">Widget unavailable</string>
+    <string name="widget_loading">Loading calendar</string>
+    <string name="widget_retry">Tap to retry</string>
+    <string name="refresh_widget">Refresh widget</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string-array name="weekday_short">
+        <item>Mo</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>Su</item>
+    </string-array>
+    <string name="all_day_label">All day</string>
+    <string name="all_day_range">All day: %1$s - %2$s</string>
+    <string name="timed_range">%1$s %2$s - %3$s %4$s</string>
+    <string name="timed_same_day">%1$s - %2$s</string>
+    <plurals name="minutes_before">
+        <item quantity="one">%d minute before</item>
+        <item quantity="other">%d minutes before</item>
+    </plurals>
+    <plurals name="many_events_accessibility">
+        <item quantity="one">1 event, first: %s</item>
+        <item quantity="other">%d events, first: %s</item>
+    </plurals>
+    <plurals name="more_agenda_items">
+        <item quantity="one">+1 more</item>
+        <item quantity="other">+%d more</item>
+    </plurals>
+</resources>

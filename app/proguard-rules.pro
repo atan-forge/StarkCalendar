@@ -1,0 +1,6 @@
+-keep class com.stark.calendar.ui.widget.StarkWidgetReceiver { *; }
+-keep class com.stark.calendar.ui.widget.StarkWidget { *; }
+-keep class com.stark.calendar.ui.widget.RefreshAction { *; }
+-keep class com.stark.calendar.ui.widget.RetryAction { *; }
+-keep class com.stark.calendar.ui.widget.PrevMonthAction { *; }
+-keep class com.stark.calendar.ui.widget.NextMonthAction { *; }
